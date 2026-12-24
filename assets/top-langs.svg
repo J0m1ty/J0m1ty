@@ -13,7 +13,7 @@
   <rect class="card" x="0.5" y="0.5" rx="4.5" width="299" height="189"/>
   <text x="25" y="35" class="title">Most Used Languages</text>
   <mask id="bar-mask"><rect x="25" y="55" width="250" height="8" rx="5" fill="white"/></mask>
-  <g mask="url(#bar-mask)"><g transform="translate(25, 55)"><rect x="0.00" y="0" width="113.38" height="8" fill="#7355dd"/><rect x="113.38" y="0" width="96.10" height="8" fill="#3178c6"/><rect x="209.49" y="0" width="20.45" height="8" fill="#222c37"/><rect x="229.94" y="0" width="7.38" height="8" fill="#3572A5"/><rect x="237.32" y="0" width="7.30" height="8" fill="#b07219"/><rect x="244.62" y="0" width="3.02" height="8" fill="#aace60"/><rect x="247.64" y="0" width="1.67" height="8" fill="#663399"/><rect x="249.31" y="0" width="0.69" height="8" fill="#f1e05a"/></g></g>
+  <g mask="url(#bar-mask)"><g transform="translate(25, 55)"><rect x="0.00" y="0" width="113.37" height="8" fill="#7355dd"/><rect x="113.37" y="0" width="96.12" height="8" fill="#3178c6"/><rect x="209.49" y="0" width="20.45" height="8" fill="#222c37"/><rect x="229.94" y="0" width="7.38" height="8" fill="#3572A5"/><rect x="237.32" y="0" width="7.30" height="8" fill="#b07219"/><rect x="244.62" y="0" width="3.02" height="8" fill="#aace60"/><rect x="247.64" y="0" width="1.67" height="8" fill="#663399"/><rect x="249.31" y="0" width="0.69" height="8" fill="#f1e05a"/></g></g>
   <g transform="translate(25, 80)">
     <g transform="translate(0, 0)">
       <circle cx="5" cy="6" r="5" fill="#7355dd"/>
@@ -21,7 +21,7 @@
     </g>
     <g transform="translate(150, 0)">
       <circle cx="5" cy="6" r="5" fill="#3178c6"/>
-      <text x="15" y="10" class="lang">TypeScript 38.44%</text>
+      <text x="15" y="10" class="lang">TypeScript 38.45%</text>
     </g>
     <g transform="translate(0, 25)">
       <circle cx="5" cy="6" r="5" fill="#222c37"/>
